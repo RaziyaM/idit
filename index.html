@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>לוח ניהול - דמו RTL</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- סרגל עליון -->
+  <header class="topbar">
+    <div class="topbar__left">
+      <button id="toggleSidebar" class="topbar__toggle" aria-label="פתח/סגור תפריט">☰</button>
+      <span id="greeting">שלום, משתמש/ת</span>
+    </div>
+    <div class="topbar__right">
+      <span id="datetime">--:-- | -- -- ----</span>
+    </div>
+  </header>
+
+  <!-- סרגל צד (מימין ב-RTL) -->
+  <aside class="sidebar">
+    <div class="sidebar__brand">הלוגו שלי</div>
+    <nav class="sidebar__nav">
+
+      <a class="nav__item active" href="#">לוח מכירות</a>
+      <a class="nav__item" href="#">כרטיס לקוח</a>
+      <a class="nav__item" href="#">דיווחים</a>
+      <a class="nav__item" href="#">עדכון תשלום</a>
+      <a class="nav__item" href="#">הזמנות שלי</a>
+	<a class="nav__item disabled" href="#" aria-disabled="true" title="למנויים בלבד">הגדרות</a>
+
+      <a class="nav__item" href="#">יציאה</a>
+    </nav>
+  </aside>
+
+  <!-- תוכן בדיקה -->
+  <main class="content">
+    <section class="card">
+      <h2 id="contentTitle">בדיקה</h2>
+      <p id="contentText">כאן יופיע התוכן בעתיד. כרגע זו תצוגת בדיקה בלבד.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
